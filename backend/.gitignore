@@ -1,0 +1,75 @@
+##                           ##
+## -------- .NET ----------- ##
+##                           ##
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Xx]64/
+[Xx]86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bbin/
+obj/
+bin/
+Internal/
+
+# Visual Studio cache and settings
+.vs/
+*.[Cc]sproj.user
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider & Resharper Cache
+.idea/
+*.sln.DotSettings.user
+
+# Roslyn cache directories
+*.generated.cs
+*.generated.txt
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+# NuGet Packaged directory (uncomment if you don't use global package cache)
+# packages/
+
+# Publish output
+publish/
+# For .NET MAUI / Xamarin iOS
+Mtouch/
+
+# User-specific files & local secrets
+appsettings.Development.json
+appsettings.local.json
+appsettings.json
+.microsoft.dotnet.secretmanager/
+
+
+##                              ##
+## -------- LAZYVIM ----------- ##
+##                              ##
+
+# Neovim / LazyVim local directories
+.nvim/
+.nvim.lua
+
+# Backup, Swap, and Undo files
+*.swp
+*.swo
+*~
+.netrwhist
+*.un~
+
+# Session files
+Session.vim
+
+# Shada (Shared Data) history files
+*.shada
+*.shada.tmp
+
+# Log files
+*.log
